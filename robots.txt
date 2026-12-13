@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ritzx7.github.io/Nova-client/sitemap.xml

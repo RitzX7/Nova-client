@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src https://api.github.com https://novaclient-1ebbe-default-rtdb.firebaseio.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Nova Client · A free Minecraft launcher for Windows</title>
+<meta name="description" content="Nova Client is a free Minecraft: Java Edition launcher for Windows. It sets up Java, Fabric and performance mods for you, and adds a cleaner in-game menu, a HUD you can move and zoom on C.">
+<meta name="theme-color" content="#121214">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="canonical" href="https://ritzx7.github.io/Nova-client/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nova Client">
+<meta property="og:url" content="https://ritzx7.github.io/Nova-client/">
+<meta property="og:title" content="Nova Client · A free Minecraft launcher for Windows">
+<meta property="og:description" content="Press Launch. Nova sets up Java, Fabric and performance mods for you, so Minecraft runs smoother from the first start.">
+<meta property="og:image" content="https://ritzx7.github.io/Nova-client/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Nova Client title screen in Minecraft">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Nova Client","url":"https://ritzx7.github.io/Nova-client/","softwareVersion":"3.2.8","description":"A free Minecraft: Java Edition launcher for Windows with performance mods, an in-game menu, a movable HUD and zoom.","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://github.com/RitzX7/Nova-client/releases/latest/download/Nova-Client-Setup.exe","author":{"@type":"Person","name":"RitzX7"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#main" aria-label="Nova Client, back to the top">
+      <img class="brand-logo" src="img/logo.svg" width="24" height="24" alt="">
+      <img class="brand-wm" src="img/wordmark.svg" width="64" height="16" alt="">
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#changes">What’s new</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="#download">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="download" aria-labelledby="hero-h">
+    <img class="hero-bg" src="img/hero-grove-960.jpg" srcset="img/hero-grove-960.jpg 960w, img/hero-grove-1600.jpg 1600w" sizes="100vw" width="1600" height="900" alt="" decoding="async">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <a class="pill" href="#changes"><span class="pill-dot" aria-hidden="true"></span><span class="js-pill">Version 3.2.8 is out</span><span class="pill-go" aria-hidden="true">See what’s new →</span></a>
+        <h1 id="hero-h">Press Launch.<br>Nova does the rest.</h1>
+        <p class="lede">Nova Client is a free Minecraft launcher for Windows. It downloads Java, installs Fabric and sets up well-known performance mods for you, so the game runs smoother from your first launch.</p>
+
+        <div class="dl" data-dl>
+          <div class="dl-main">
+            <a class="btn btn-lg js-dl" href="https://github.com/RitzX7/Nova-client/releases/latest/download/Nova-Client-Setup.exe">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+              <span>Download for Windows</span>
+            </a>
+            <a class="dl-alt" href="https://github.com/RitzX7/Nova-client/releases/latest">or get it from GitHub</a>
+          </div>
+          <p class="dl-meta"><span class="js-ver">v3.2.8</span><span aria-hidden="true"> · </span><span class="js-size">80 MB</span><span aria-hidden="true"> · </span><time class="js-date" datetime="2026-12-12">Dec 12, 2026</time></p>
+          <p class="dl-req">Windows 10 and 11 · Minecraft: Java Edition</p>
+          <p class="dl-os" hidden></p>
+          <div class="dl-phone" hidden>
+            <p><strong>Nova runs on Windows PCs.</strong> Open this page on your computer to download it, or send yourself the link.</p>
+            <div class="dl-phone-btns">
+              <button type="button" class="btn js-copy">Copy link</button>
+              <button type="button" class="btn btn-ghost js-share" hidden>Share</button>
+            </div>
+          </div>
+          <div class="dl-next" hidden>
+            <p class="dl-next-t">Your download should be starting.</p>
+            <ol>
+              <li>Open <b>Nova-Client-Setup.exe</b>. It installs itself and opens Nova.</li>
+              <li>If Windows says <q>Windows protected your PC</q>, click <b>More info</b>, then <b>Run anyway</b>. <a href="#faq-smartscreen">Why does it say that?</a></li>
+              <li>Sign in with Microsoft and press <b>Launch</b>.</li>
+            </ol>
+          </div>
+        </div>
+
+        <p class="live" hidden><span class="live-dot" aria-hidden="true"></span><span class="js-live"></span></p>
+      </div>
+
+      <figure class="hero-shot">
+        <a class="shot frame" href="img/launcher-home-1600.jpg" data-caption="The Home page: pick a version, flip FPS Boost on or off, and press Launch.">
+          <img src="img/launcher-home-960.jpg" srcset="img/launcher-home-960.jpg 960w, img/launcher-home-1600.jpg 1600w" sizes="(min-width: 1240px) 610px, (min-width: 1081px) 50vw, 92vw" width="1600" height="1000" fetchpriority="high" alt="The Nova launcher's Home page. It greets the player by name, shows Minecraft 26.2 with a green Launch button, a version picker, the FPS Boost switch and a 3D model of the player's skin.">
+        </a>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Facts -->
+  <section class="facts" aria-label="Nova at a glance">
+    <dl class="wrap facts-in">
+      <div class="fact"><dt>Price</dt><dd class="fact-v">Free</dd><dd class="fact-n">Nothing to buy inside</dd></div>
+      <div class="fact"><dt>Minecraft</dt><dd class="fact-v">1.21.4 to 26.2</dd><dd class="fact-n">Java Edition</dd></div>
+      <div class="fact"><dt>Updates</dt><dd class="fact-v">Automatic</dd><dd class="fact-n">Restart when it suits you</dd></div>
+      <div class="fact"><dt>Sign-in</dt><dd class="fact-v">Microsoft</dd><dd class="fact-n">On Microsoft’s own page</dd></div>
+    </dl>
+  </section>
+
+  <!-- FPS Boost -->
+  <section class="sec" id="features" aria-labelledby="fps-h">
+    <div class="wrap feat">
+      <div class="feat-copy">
+        <p class="eyebrow">FPS Boost</p>
+        <h2 id="fps-h">More frames, without hunting for mods.</h2>
+        <p>FPS Boost is switched on from the start. Nova downloads seven well-known performance mods from Modrinth, checks that they get along with your other mods before every launch, gives Minecraft a sensible amount of memory for your PC and turns VSync off. You don’t have to touch a setting.</p>
+        <ul class="chips" aria-label="The mods FPS Boost installs">
+          <li><a href="https://modrinth.com/mod/sodium" target="_blank" rel="noopener">Sodium</a></li>
+          <li><a href="https://modrinth.com/mod/lithium" target="_blank" rel="noopener">Lithium</a></li>
+          <li><a href="https://modrinth.com/mod/ferrite-core" target="_blank" rel="noopener">FerriteCore</a></li>
+          <li><a href="https://modrinth.com/mod/immediatelyfast" target="_blank" rel="noopener">ImmediatelyFast</a></li>
+          <li><a href="https://modrinth.com/mod/entityculling" target="_blank" rel="noopener">Entity Culling</a></li>
+          <li><a href="https://modrinth.com/mod/moreculling" target="_blank" rel="noopener">MoreCulling</a></li>
+          <li><a href="https://modrinth.com/mod/modernfix" target="_blank" rel="noopener">ModernFix</a></li>
+        </ul>
+        <p class="small">These mods are made by their own authors. Nova only fetches them for you and keeps them matched to your Minecraft version.</p>
+      </div>
+
+      <figure class="card fps">
+        <figcaption>
+          <span class="fps-t">About twice the frames, in one test</span>
+          <span class="fps-s">Frames per second, standing in the same spot</span>
+        </figcaption>
+        <table class="bars">
+          <caption class="sr">Frames per second in the same spot of a Minecraft 26.2 world, without and with FPS Boost</caption>
+          <tbody>
+            <tr>
+              <th scope="row">Without FPS Boost</th>
+              <td><span class="bar-row"><span class="bar bar-base" tabindex="0" data-v="505 FPS" data-k="Without FPS Boost" aria-label="Without FPS Boost: 505 frames per second"></span><span class="bar-v">505</span></span></td>
+            </tr>
+            <tr>
+              <th scope="row">With FPS Boost</th>
+              <td><span class="bar-row"><span class="bar bar-hi" tabindex="0" data-v="1,040 FPS" data-k="With FPS Boost" aria-label="With FPS Boost: 1,040 frames per second"></span><span class="bar-v">1,040</span></span></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="fps-note">Measured on one PC on Dec 12, 2026, with VSync off. Your numbers will be different: they depend on your hardware and on what’s on screen.</p>
+        <div class="tip" role="presentation" hidden><strong class="tip-v"></strong><span class="tip-k"><i class="tip-key" aria-hidden="true"></i><span class="tip-k-t"></span></span></div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- In-game menus -->
+  <section class="sec band" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">In the game</p>
+          <h2 id="menu-h">The menus get a makeover too.</h2>
+        </div>
+        <p>On Minecraft 26.2, Nova swaps the title screen and the Esc menu for its own, in your launcher colors. The title screen keeps the last server you played on one click away.</p>
+      </div>
+      <div class="duo">
+        <figure>
+          <a class="shot frame" href="img/game-title-1600.jpg" data-caption="The Nova title screen, with one of your own screenshots behind it (Customize, then In-game menu).">
+            <img src="img/game-title-960.jpg" srcset="img/game-title-960.jpg 960w, img/game-title-1600.jpg 1600w" sizes="(min-width: 1240px) 576px, (min-width: 761px) 46vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="Nova's title screen in Minecraft: the pixel Nova logo above Singleplayer, Multiplayer and Realms buttons, shortcuts to mods, shaders, resource packs and news, and a Jump back in card, over a sunny cherry grove.">
+          </a>
+          <figcaption>The title screen. The picture behind it can be any screenshot of yours.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot frame" href="img/game-pause-1600.jpg" data-caption="Press Esc: your world’s name, the day, the dimension and how many mods you’re running.">
+            <img src="img/game-pause-960.jpg" srcset="img/game-pause-960.jpg 960w, img/game-pause-1600.jpg 1600w" sizes="(min-width: 1240px) 576px, (min-width: 761px) 46vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="Nova's Esc menu over a blurred game: the world name Weekend Survival, Day 1, Overworld, 9 mods, and buttons for Back to Game, Advancements, Statistics, Options, HUD Editor and Save and Quit to Title.">
+          </a>
+          <figcaption>Press Esc and you see your world, the day and your mod count at a glance.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HUD -->
+  <section class="sec" aria-labelledby="hud-h">
+    <div class="wrap feat rev">
+      <div class="feat-copy">
+        <p class="eyebrow">HUD</p>
+        <h2 id="hud-h">Everything you check, right on screen.</h2>
+        <p>FPS, clicks per second, keystrokes, coordinates, armor, ping and a clock. Press <kbd>Right Shift</kbd> to open the HUD editor, drag the boxes wherever you like and right-click one to hide it. They snap into line with the screen edges and with each other, and Nova remembers where you put them.</p>
+        <figure class="mini">
+          <a class="shot frame" href="img/game-hud-editor-1600.jpg" data-caption="The HUD editor: drag the boxes on the screen, click a row to switch it on or off.">
+            <img src="img/game-hud-editor-960.jpg" srcset="img/game-hud-editor-960.jpg 960w, img/game-hud-editor-1600.jpg 1600w" sizes="(min-width: 960px) 420px, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="The Nova HUD editor over the game: a list of the seven HUD boxes, all switched on, with Reset and Done buttons. The boxes themselves are outlined on the left so you can drag them.">
+          </a>
+          <figcaption>The editor. Right Shift opens it from anywhere in the game.</figcaption>
+        </figure>
+      </div>
+      <figure>
+        <a class="shot frame" href="img/game-hud-1600.jpg" data-caption="Every HUD box switched on. Ping only shows up on a server, so there are six here.">
+          <img src="img/game-hud-960.jpg" srcset="img/game-hud-960.jpg 960w, img/game-hud-1600.jpg 1600w" sizes="(min-width: 1240px) 652px, (min-width: 1081px) 54vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="Minecraft in a cherry grove with Nova's HUD: 598 FPS, clicks per second, a clock, coordinates and facing direction, a keystrokes display and armor durability.">
+        </a>
+        <figcaption>Every box switched on. Ping shows up once you join a server.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Zoom -->
+  <section class="sec sec-tight" aria-labelledby="zoom-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Zoom</p>
+          <h2 id="zoom-h">Zoom in without carrying a spyglass.</h2>
+        </div>
+        <p>Hold <kbd>C</kbd> to look closer. Scroll while you hold it to zoom further, and let go to come back. Your mouse slows down while you’re zoomed in, so aiming stays steady.</p>
+      </div>
+      <figure class="cmp">
+        <div class="cmp-legend" aria-hidden="true"><span>← Normal</span><span>Holding C · 4× →</span></div>
+        <div class="cmp-box">
+          <img class="cmp-a" src="img/game-zoom-off-960.jpg" srcset="img/game-zoom-off-960.jpg 960w, img/game-zoom-off-1600.jpg 1600w" sizes="(min-width: 1240px) 1180px, 94vw" width="1600" height="900" loading="lazy" decoding="async" alt="The normal view: a round grassy hill far away on the horizon.">
+          <div class="cmp-b">
+            <img src="img/game-zoom-on-960.jpg" srcset="img/game-zoom-on-960.jpg 960w, img/game-zoom-on-1600.jpg 1600w" sizes="(min-width: 1240px) 1180px, 94vw" width="1600" height="900" loading="lazy" decoding="async" alt="The same view while holding C: the hill fills the screen and you can see its blocks.">
+          </div>
+          <input class="cmp-range" type="range" min="0" max="100" value="50" step="1" aria-label="Compare the normal view with the zoomed view">
+          <div class="cmp-line" aria-hidden="true"><span class="cmp-knob"><svg viewBox="0 0 24 24"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></svg></span></div>
+        </div>
+        <figcaption>Drag the handle. Same spot, before and after holding C.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section class="sec band" aria-labelledby="lib-h">
+    <div class="wrap feat">
+      <div class="feat-copy">
+        <p class="eyebrow">Library</p>
+        <h2 id="lib-h">Mods, resource packs and shaders in one list.</h2>
+        <p>Search Modrinth without leaving Nova and install with one click. Moved to another Minecraft version? <b>Match mods</b> swaps each of your mods for the file made for it. You can also drag files or whole folders onto the Library page.</p>
+      </div>
+      <figure>
+        <a class="shot frame" href="img/launcher-library-1600.jpg" data-caption="The Library: your mods with their Modrinth details, and which ones have updates.">
+          <img src="img/launcher-library-960.jpg" srcset="img/launcher-library-960.jpg 960w, img/launcher-library-1600.jpg 1600w" sizes="(min-width: 1240px) 652px, (min-width: 1081px) 54vw, 92vw" width="1600" height="1000" loading="lazy" decoding="async" alt="The Library page in the Nova launcher: nine installed mods, among them Cloth Config API, Entity Culling, Fabric API, FerriteCore and ImmediatelyFast, each with its icon, author, version and download count. Three have updates ready.">
+        </a>
+        <figcaption>Your mods, their authors and which ones have updates.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Customize -->
+  <section class="sec" aria-labelledby="look-h">
+    <div class="wrap feat rev">
+      <div class="feat-copy">
+        <p class="eyebrow">Customize</p>
+        <h2 id="look-h">Make it look like yours.</h2>
+        <p>Six themes, a row of accent colors, four fonts, and your own pictures behind the launcher and the in-game menu. Add a little snow, stars or embers if you like. Got a setup you’re proud of? Share it as a theme code.</p>
+        <ul class="themes" aria-label="The six themes">
+          <li class="th th-graphite"><span class="th-sw" aria-hidden="true"><i></i><i></i><i></i></span>Graphite</li>
+          <li class="th th-midnight"><span class="th-sw" aria-hidden="true"><i></i><i></i><i></i></span>Midnight</li>
+          <li class="th th-forest"><span class="th-sw" aria-hidden="true"><i></i><i></i><i></i></span>Forest</li>
+          <li class="th th-rose"><span class="th-sw" aria-hidden="true"><i></i><i></i><i></i></span>Rose</li>
+          <li class="th th-violet"><span class="th-sw" aria-hidden="true"><i></i><i></i><i></i></span>Violet</li>
+          <li class="th th-paper"><span class="th-sw" aria-hidden="true"><i></i><i></i><i></i></span>Paper</li>
+        </ul>
+      </div>
+      <figure class="stack">
+        <a class="shot frame stack-back" href="img/launcher-customize-1600.jpg" data-caption="The Customize page: theme, accent color, font, and pictures for the launcher and the in-game menu.">
+          <img src="img/launcher-customize-960.jpg" srcset="img/launcher-customize-960.jpg 960w, img/launcher-customize-1600.jpg 1600w" sizes="(min-width: 960px) 540px, 84vw" width="1600" height="1000" loading="lazy" decoding="async" alt="The Customize page: six theme cards with Graphite selected, a row of accent color dots, the fonts Default, Soft, Condensed and Serif, and boxes for a background picture and an in-game menu picture.">
+        </a>
+        <a class="shot frame stack-front" href="img/launcher-paper-1600.jpg" data-caption="The Home page in Paper, the light theme.">
+          <img src="img/launcher-paper-960.jpg" srcset="img/launcher-paper-960.jpg 960w, img/launcher-paper-1600.jpg 1600w" sizes="(min-width: 960px) 400px, 64vw" width="1600" height="1000" loading="lazy" decoding="async" alt="The Home page in the light Paper theme, with a pale sidebar and top bar.">
+        </a>
+        <figcaption>The Customize page, and Home in Paper, the light theme.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Arcade -->
+  <section class="sec band" aria-labelledby="arc-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Arcade</p>
+          <h2 id="arc-h">Something to play while you wait.</h2>
+        </div>
+        <p>Nova Flap, Snake, Breakout and Warden Run live at the bottom of the Home page. Each one has an online top 10 with everyone’s Minecraft name and best score.</p>
+      </div>
+      <figure>
+        <a class="shot frame" href="img/launcher-arcade-1600.jpg" data-caption="Nova Flap, one of the four arcade games, with its online leaderboard.">
+          <img src="img/launcher-arcade-960.jpg" srcset="img/launcher-arcade-960.jpg 960w, img/launcher-arcade-1600.jpg 1600w" sizes="(min-width: 1200px) 1160px, 94vw" width="1600" height="468" loading="lazy" decoding="async" alt="Nova Flap in the launcher: a small bird flies over pine trees toward green pipes, next to a Top 10 leaderboard panel.">
+        </a>
+        <figcaption>Nova Flap. Click or press Space to flap.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Small things -->
+  <section class="sec" aria-labelledby="small-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">The small stuff</p>
+          <h2 id="small-h">The bits you only notice when they’re missing.</h2>
+        </div>
+      </div>
+      <ul class="specs">
+        <li>
+          <h3>Java, handled</h3>
+          <p>Nova reads which Java your Minecraft version needs, downloads it from Adoptium and checks the file before using it.</p>
+        </li>
+        <li>
+          <h3>More than one account</h3>
+          <p>Add every Microsoft account you play on and switch between them from the menu in the top-right corner. They’re saved encrypted on your PC.</p>
+        </li>
+        <li>
+          <h3>Your servers, live</h3>
+          <p>See whether a server is up, its ping and how many people are on, then join it with one click.</p>
+        </li>
+        <li>
+          <h3>Search with <kbd>Ctrl</kbd> <kbd>K</kbd></h3>
+          <p>Jump to any page, server or world, or run a command, without reaching for the mouse.</p>
+        </li>
+        <li>
+          <h3>Logs you can share</h3>
+          <p>If Minecraft crashes, the launch log is one click away. Your sign-in details and Windows username are kept out of it.</p>
+        </li>
+        <li>
+          <h3>Quiet updates</h3>
+          <p>New versions download in the background. Click <q>Restart to update</q> when you see it, or let it install the next time you close Nova.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Install -->
+  <section class="sec band" id="install" aria-labelledby="inst-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Getting started</p>
+          <h2 id="inst-h">Three steps, and one of them is a warning.</h2>
+        </div>
+        <p>You need Windows 10 or 11, a Microsoft account that owns Minecraft: Java Edition, and an internet connection for the first start.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-n" aria-hidden="true">1</span>
+          <h3>Download and open it</h3>
+          <p>Open <b>Nova-Client-Setup.exe</b>. There are no questions to answer: it installs itself and opens Nova.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">2</span>
+          <h3>Get past the blue box</h3>
+          <p>If Windows says <q>Windows protected your PC</q>, click</p>
+          <p class="seq"><span class="key">More info</span><span class="seq-arrow" aria-hidden="true">→</span><span class="key">Run anyway</span></p>
+          <p>Nova’s installer isn’t signed yet, so Windows doesn’t know it. <a href="#faq-smartscreen">More about that</a>.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">3</span>
+          <h3>Sign in and press Launch</h3>
+          <p>Sign in on Microsoft’s page, pick a version and press <b>Launch</b>. The first start downloads Minecraft and Java, so give it a few minutes.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- What's new -->
+  <section class="sec" id="changes" aria-labelledby="chg-h">
+    <div class="wrap narrow">
+      <p class="eyebrow">What’s new</p>
+      <h2 id="chg-h">Recent updates</h2>
+      <p class="sec-sub">Nova updates itself, so you get these without doing anything.</p>
+      <ol class="log js-log">
+        <li class="log-item" data-v="3.2.8">
+          <div class="log-when"><span class="log-v">3.2.8</span><time datetime="2026-12-12">Dec 12, 2026</time></div>
+          <div class="log-body"><p>The top bar now shows how many players have Nova open right now. Hover over it to see how many PCs have installed Nova.</p></div>
+        </li>
+        <li class="log-item" data-v="3.2.7">
+          <div class="log-when"><span class="log-v">3.2.7</span><time datetime="2026-12-12">Dec 12, 2026</time></div>
+          <div class="log-body"><p>Signing in when Nova starts is quicker and more reliable. Nova gives up on a stuck request instead of waiting forever, tries again when your connection drops and tells you in plain words what went wrong.</p></div>
+        </li>
+        <li class="log-item" data-v="3.2.6">
+          <div class="log-when"><span class="log-v">3.2.6</span><time datetime="2026-12-12">Dec 12, 2026</time></div>
+          <div class="log-body"><p>A big one. The in-game HUD, the HUD editor and zoom arrived, along with a new pixel-art look. It also fixed a crash at start-up when FPS Boost was on, put the scores of all four arcade games online, and brought a long list of security and bug fixes.</p></div>
+        </li>
+      </ol>
+      <p class="log-more"><a href="https://github.com/RitzX7/Nova-client/releases">Every release is on GitHub →</a></p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec band" id="faq" aria-labelledby="faq-h">
+    <div class="wrap narrow">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-h">Questions you might have</h2>
+      <div class="faq">
+        <details id="faq-free">
+          <summary>Is Nova really free?</summary>
+          <p>Yes. There’s nothing to buy inside it either: no premium version, no cosmetics shop.</p>
+        </details>
+        <details id="faq-own">
+          <summary>Do I need to own Minecraft?</summary>
+          <p>Yes. Nova signs in with your Microsoft account and plays the copy of Minecraft: Java Edition you already own. It doesn’t do offline or cracked accounts.</p>
+        </details>
+        <details id="faq-versions">
+          <summary>Which Minecraft versions does it support?</summary>
+          <p>Minecraft 1.21.4 up to 26.2. New players start on 26.2. The launcher, FPS Boost and the Library work with all of them. Nova’s own title screen, Esc menu, HUD and zoom are only on 26.2 for now.</p>
+        </details>
+        <details id="faq-smartscreen">
+          <summary>Windows says it protected my PC. Is Nova safe?</summary>
+          <p>That blue box appears for programs whose installer isn’t signed with a code-signing certificate. Those certificates cost money every year, and Nova doesn’t have one yet. Click <b>More info</b>, then <b>Run anyway</b>.</p>
+          <p>Some antivirus programs are wary of new unsigned programs for the same reason. Only make an exception for an installer you downloaded from this page or from Nova’s GitHub releases.</p>
+        </details>
+        <details id="faq-ban">
+          <summary>Can I get banned for using Nova?</summary>
+          <p>Nova has no cheats: no x-ray, no auto-clicker, no reach. The HUD shows things Minecraft already tells you (your coordinates are the same ones you see with F3), and zoom does what a spyglass does. Some servers have their own rules about client mods, so check them if you’re unsure.</p>
+        </details>
+        <details id="faq-fps">
+          <summary>Will my game really run faster?</summary>
+          <p>Usually, yes. In one test on Minecraft 26.2, FPS Boost took the same spot from 505 to 1,040 frames per second. How much you gain depends on your PC. If anything looks wrong, you can switch FPS Boost off on the Home page.</p>
+        </details>
+        <details id="faq-mods">
+          <summary>Can I add my own mods?</summary>
+          <p>Yes. Search Modrinth in the Library, or drop <code>.jar</code> files onto the window. If one of your mods says it doesn’t work with one of the FPS Boost mods, Nova leaves that FPS Boost mod out so the game still starts.</p>
+        </details>
+        <details id="faq-files">
+          <summary>Where does Nova keep its files?</summary>
+          <p>The game files live in <code>%APPDATA%\.ritzclient</code>, separate from the normal <code>.minecraft</code> folder, so your vanilla worlds and settings are left alone. The launcher’s own settings are in <code>%APPDATA%\RitzClient</code>.</p>
+        </details>
+        <details id="faq-account">
+          <summary>Is my Microsoft account safe?</summary>
+          <p>You type your password on Microsoft’s own sign-in page, not into Nova. What Nova keeps is the sign-in token Microsoft sends back, and it stores that encrypted on your PC with Windows’ built-in protection.</p>
+        </details>
+        <details id="faq-online">
+          <summary>What does Nova send over the internet?</summary>
+          <p>Only what it needs to work:</p>
+          <ul>
+            <li>Microsoft and Mojang, to sign you in, download the game and show Minecraft news.</li>
+            <li>Fabric, Adoptium and Modrinth, for the mod loader, Java and mods. GitHub, to check for updates.</li>
+            <li>mc-heads.net, to show Minecraft skins and faces.</li>
+            <li>The Minecraft servers in your list, to check whether they’re up.</li>
+            <li>The arcade leaderboards: your Minecraft name and player ID, your best score and how many games you’ve played.</li>
+            <li>Two counters: a +1 every five minutes while Nova is open, for the <q>Online</q> number, and a +1 the first time it runs on a PC. Nothing else goes with them, not even your name.</li>
+          </ul>
+          <p>There are no ads, and nothing tracks you beyond those two anonymous counters.</p>
+        </details>
+        <details id="faq-mac">
+          <summary>Does it work on Mac or Linux?</summary>
+          <p>Not yet, sorry. Nova only runs on Windows 10 and 11 for now.</p>
+        </details>
+        <details id="faq-update">
+          <summary>How do I update?</summary>
+          <p>You don’t have to. Nova checks GitHub for a new version when it starts and every three hours after that, and downloads it in the background. When it’s ready you’ll see <q>Restart to update</q>. Click it, or the update installs the next time you close Nova.</p>
+        </details>
+        <details id="faq-uninstall">
+          <summary>How do I uninstall it?</summary>
+          <p>Open Windows Settings, go to Apps, then Installed apps, and uninstall <b>Nova Client</b>. Your worlds and settings stay behind in case you come back. To remove those too, delete the <code>.ritzclient</code> and <code>RitzClient</code> folders in <code>%APPDATA%</code>.</p>
+        </details>
+        <details id="faq-help">
+          <summary>Something broke. Where do I get help?</summary>
+          <p><a href="https://github.com/RitzX7/Nova-client/issues">Open an issue on GitHub</a>. Paste your launch log (the page icon at the bottom left of Nova, then <b>Copy log</b>) and say what you clicked right before it broke. That helps a lot.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Last call -->
+  <section class="sec end" aria-labelledby="end-h">
+    <div class="wrap end-in">
+      <img class="end-logo" src="img/logo.svg" width="48" height="48" alt="">
+      <h2 id="end-h">Ready when you are.</h2>
+      <p>Free, quick to install, and it keeps itself up to date.</p>
+      <div class="dl dl-center" data-dl>
+        <div class="dl-main">
+          <a class="btn btn-lg js-dl" href="https://github.com/RitzX7/Nova-client/releases/latest/download/Nova-Client-Setup.exe">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+            <span>Download for Windows</span>
+          </a>
+        </div>
+        <p class="dl-meta"><span class="js-ver">v3.2.8</span><span aria-hidden="true"> · </span><span class="js-size">80 MB</span><span aria-hidden="true"> · </span><time class="js-date" datetime="2026-12-12">Dec 12, 2026</time></p>
+        <p class="dl-os" hidden></p>
+        <div class="dl-phone" hidden>
+          <p><strong>Nova runs on Windows PCs.</strong> Open this page on your computer to download it, or send yourself the link.</p>
+          <div class="dl-phone-btns">
+            <button type="button" class="btn js-copy">Copy link</button>
+            <button type="button" class="btn btn-ghost js-share" hidden>Share</button>
+          </div>
+        </div>
+        <div class="dl-next" hidden>
+          <p class="dl-next-t">Your download should be starting.</p>
+          <ol>
+            <li>Open <b>Nova-Client-Setup.exe</b>. It installs itself and opens Nova.</li>
+            <li>If Windows says <q>Windows protected your PC</q>, click <b>More info</b>, then <b>Run anyway</b>. <a href="#faq-smartscreen">Why does it say that?</a></li>
+            <li>Sign in with Microsoft and press <b>Launch</b>.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="brand" href="#main" aria-label="Nova Client, back to the top">
+        <img class="brand-logo" src="img/logo.svg" width="24" height="24" alt="">
+        <img class="brand-wm" src="img/wordmark.svg" width="64" height="16" alt="">
+      </a>
+      <p>A free Minecraft launcher for Windows, made by <a href="https://github.com/RitzX7">RitzX7</a>.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#download">Download</a>
+      <a href="https://github.com/RitzX7/Nova-client/releases">Releases</a>
+      <a href="https://github.com/RitzX7/Nova-client/issues">Report a problem</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="foot-legal">
+      <p>FPS Boost uses Sodium, Lithium, FerriteCore, ImmediatelyFast, Entity Culling, MoreCulling and ModernFix. They belong to their authors and come from Modrinth.</p>
+      <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+      <p>This site uses no cookies and no trackers. It only asks GitHub for the newest version and Nova’s server for the online count.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lb" aria-label="Screenshot viewer">
+  <figure class="lb-fig">
+    <img class="lb-img" alt="">
+    <figcaption class="lb-cap"></figcaption>
+  </figure>
+  <p class="lb-count" aria-live="polite"></p>
+  <button type="button" class="lb-btn lb-prev" aria-label="Previous screenshot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button type="button" class="lb-btn lb-next" aria-label="Next screenshot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  <button type="button" class="lb-btn lb-close" aria-label="Close" autofocus><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</dialog>
+
+<p class="toast" role="status" aria-live="polite" hidden></p>
+</body>
+</html>
