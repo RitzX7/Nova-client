@@ -323,6 +323,7 @@ h3 { margin-bottom: 8px; font-size: 18px; line-height: 1.3; }
 }
 .chips a:hover { border-color: var(--line3); background: var(--sf2); color: var(--tx); }
 .mini { max-width: 440px; margin-top: 30px; }
+.solo { max-width: 960px; margin-inline: auto; }
 .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 
 /* ---------- FPS chart: emphasis bars, built as a table ---------- */
